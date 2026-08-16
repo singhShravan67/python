@@ -7,7 +7,7 @@ from datetime import datetime
 import tkintermapview
 
 # --- API CONFIG ---
-API_KEY = "4a2b1987b4ef2f196b0b222514ae5f86"
+API_KEY = ""
 BASE_URL = "http://api.openweathermap.org/data/2.5/weather?"
 
 # --- FUNCTIONS ---
